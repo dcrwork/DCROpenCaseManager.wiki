@@ -28,6 +28,7 @@ The settings are:
 * RedirectUrl- location of the solution in Azure - if applicable
 * Tenant - directory/tenant in Azure - if applicable
 
+![appSettings](https://wiki.dcrgraphs.net/Attachments/OpenCaseManager/appsettings.png)
 
 # Instruction pages
 Instructions in DCR Open Case Manager is retrieved from the DCR graph description.
