@@ -1,0 +1,1 @@
+#DCR Open Case Manager - Configuration
