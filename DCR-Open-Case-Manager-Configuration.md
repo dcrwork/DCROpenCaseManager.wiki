@@ -34,3 +34,7 @@ Instructions in DCR Open Case Manager is retrieved from the DCR graph descriptio
 For MUS and Form two specific pages exists which are located as defined in Web.config - see above.
 
 # Localization
+Localization files for specific languages are found in wwwroot/Scripts/Translations where localization files are named depending on the user locale. Currently we localize in two languages:
+* Danish - da-DK.js
+* US English - en-US.js
+The file "DCR translations - data.csv" is a comma separated file for editing translations in Excel. Once done and modified we have a script that will generate the relevant language files.
