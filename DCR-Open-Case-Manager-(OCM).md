@@ -1,4 +1,5 @@
 # Welcome to the DCR Open Case Manager (OCM) wiki!
-{TOC}
+
 
 ## Configuration
+Please refer to [[Configuration]] for details.
