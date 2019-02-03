@@ -12,6 +12,18 @@ The settings are:
 * DCRActiveRepositoryUser - the service user accessing graphs
 * DCRActiveRepositoryUserPassword - the password of the service user
 * UseProcessEngine - true or false
-** if true DCR Open Case Manager use the process engine on premise and you need the obtain the engine from DCR Solutions.
-** if false DCR Open Case Manager use DCR Active Repository
-
+*   if true DCR Open Case Manager use the process engine on premise and you need the obtain the engine from DCR Solutions.
+*   if false DCR Open Case Manager use DCR Active Repository
+* MUSGraphId - the id of the DCR graph to be used in the built-in MUS process
+* PersonalFileLocation - location of personal documents stored in DCR Open Case Manager
+* InstanceFileLocation - location of instance files stored in DCR Open Case Manager
+* FormInstructionHtmlLocation - html page for the form instruction
+* MUSInstructionHtmlLocation - html page for the MUS instruction
+* MUSLeaderRole - the role in the DCR Graph of the manager/leader
+* MUSEMployeeRole - the role in the DCR Graph of the employee
+* HideDocumentWebpart - true or false - hide the document web part on the instance page
+* NodeWordDocumentServer - the URL of the Node.js document server
+* DocFormServerUrl - URL of the DCR Form Server, typically https://form.dcrgraphs.net
+* Authority - authentication source
+* RedirectUrl- location of the solution in Azure - if applicable
+* Tenant - directory/tenant in Azure - if applicable
