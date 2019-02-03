@@ -29,3 +29,8 @@ The settings are:
 * Tenant - directory/tenant in Azure - if applicable
 
 # Instruction pages
+Instructions in DCR Open Case Manager is retrieved from the DCR graph description.
+
+For MUS and Form two specific pages exists which are located as defined in Web.config - see above.
+
+# Localization
