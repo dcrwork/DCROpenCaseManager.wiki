@@ -27,3 +27,5 @@ The settings are:
 * Authority - authentication source
 * RedirectUrl- location of the solution in Azure - if applicable
 * Tenant - directory/tenant in Azure - if applicable
+
+# Instruction pages
