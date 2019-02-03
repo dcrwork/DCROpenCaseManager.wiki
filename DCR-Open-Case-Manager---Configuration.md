@@ -8,7 +8,7 @@ DCR Open Case Manager can be configured in various ways:
 Web.config contain a set of parameters in the appSettings area:
 
 The settings are:
-|| DCRActiveRepository |jjj ||
-|| DCRActiveRepositoryUser | ||
-|| DCRActiveRepositoryUserPassword | ||
+* DCRActiveRepository
+* DCRActiveRepositoryUser
+* DCRActiveRepositoryUserPassword
 
