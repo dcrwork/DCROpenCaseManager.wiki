@@ -1,3 +1,3 @@
 Welcome to the DCROpenCaseManager wiki!
 
-[[Configuration]]
+[[DCR Open Case Manager - Configuration|Configuration]]
