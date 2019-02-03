@@ -40,3 +40,5 @@ Localization files for specific languages are found in wwwroot/Scripts/Translati
 * Danish - da-DK.js
 * US English - en-US.js
 The file "DCR translations - data.csv" is a comma separated file for editing translations in Excel. Once done and modified we have a script that will generate the relevant language files.
+
+![localization](https://wiki.dcrgraphs.net/Attachments/OpenCaseManager/localization.png)
