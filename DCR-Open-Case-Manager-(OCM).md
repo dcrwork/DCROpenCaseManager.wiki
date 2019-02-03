@@ -2,4 +2,4 @@
 
 
 ## Configuration
-Please refer to [[Configuration]] for details.
+Please refer to [[DCR Open Case Manager - Configuration|Configuration]] for details.
