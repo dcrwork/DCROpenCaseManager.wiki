@@ -1,1 +1,27 @@
-Pleae refer to [[https://wiki.dcrgraphs.net/wiki/108]](DCRGraphs.net wiki) for details
+Please refer to [[https://wiki.dcrgraphs.net/wiki/108]](DCRGraphs.net wiki) for details
+
+# Important dates
+- [ ] <b>11/02</b>: First meeting with PO
+- [ ] <b>07/03</b>: 1st delivery for exam review
+- [ ] <b>13/03 13.00-14.00</b>: 1st exam review
+- [ ] <b>04/04</b>: 2nd delivery for exam review
+- [ ] <b>10/04 14.00-15.00</b>: 2nd exam review
+- [ ] <b>09/05</b>: 3rd delivery for exam review
+- [ ] <b>13/14/15/05</b>: 3rd exam review
+
+## Sprints
+- [ ] 13/02 - 20/02
+- [ ] 20/02 - 06/03
+- [ ] 06/03 - 20/03
+- [ ] 20/03 - 03/04
+- [ ] 03/04 - 17/04
+- [ ] 17/04 - 01/05
+- [ ] 01/05 - 08/05
+
+# SCRUM
+Mondays and Wednesday(when it's not a sprint day): stand-up meeting <br>
+Every second(ish) Wednesday: SPRINT
+
+# Meetings
+Monday: 12.00 - ?? <br>
+Wednesday: 10.00 - ??
