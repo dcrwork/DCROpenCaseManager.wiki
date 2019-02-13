@@ -1,4 +1,4 @@
-**Definition of Done**
+**Definition of Done:**
 
 If the code can be tested, it should be. (Unit + functional)
 
