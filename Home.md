@@ -1,4 +1,4 @@
-Please refer to [[https://wiki.dcrgraphs.net/wiki/108]](DCRGraphs.net wiki) for details
+Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for details
 
 # Important dates
 - [ ] <b>11/02</b>: First meeting with PO
