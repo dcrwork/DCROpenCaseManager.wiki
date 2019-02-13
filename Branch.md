@@ -17,7 +17,7 @@ The structure is as following
 |  | \  
 |  |  | Sprint2  
 |  |  | Sprint2/[task_name_1]  
-:  :  : 👍   
+:  :  :  
 |  | /
 |  |  
 | /  
