@@ -1,4 +1,3 @@
-# Branch
 
 Our development team use our own developer branch. From the development branch, we make a new branch for each sprint. All tasks in the sprint are grouped under the sprint branch with [sprint]/[task_name].
 
