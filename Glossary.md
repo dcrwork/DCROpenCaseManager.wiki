@@ -1,3 +1,11 @@
+**Definition of Done**
+
+If the code can be tested, it should be. (Unit + functional)
+
+Another developer should have reviewed and approved. If not approved, the code should be redone. 
+
+
+
 **Glossary:**
 
 Sprint review: A scrum review in the end of a sprint period. This meeting should review how well the sprint backlog has been accomplished.
