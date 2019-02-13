@@ -4,6 +4,7 @@ If the code can be tested, it should be. (Unit + functional)
 
 Another developer should have reviewed and approved. If not approved, the code should be redone. 
 
+After this the task should be merged into the appropriate sprint branch.
 
 
 **Glossary:**
