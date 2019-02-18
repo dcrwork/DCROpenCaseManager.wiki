@@ -3,6 +3,7 @@ Agenda
 * Vision
 * Explain current system
 * Get everybody on the github site
+* (Scrum 101)
 * Sprint planning
     * What product backlog items should we take
     * Can we split them into smaller items
