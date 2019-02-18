@@ -1,5 +1,6 @@
 Agenda
 * What are your roles in the project?
+* Vision
 * Explain current system
 * Get everybody on the github site
 * Sprint planning
