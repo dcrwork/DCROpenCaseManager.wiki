@@ -6,6 +6,7 @@ Agenda
 * (Scrum 101)
 * Sprint planning
     * What product backlog items should we take
+    * More concrete tasks in the backlog 
     * Can we split them into smaller items
     * Can we agree on the sprint backlog
     * DOD
