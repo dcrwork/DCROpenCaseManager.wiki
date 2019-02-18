@@ -9,6 +9,6 @@ Agenda
     * More concrete tasks in the backlog 
     * Can we split them into smaller items
     * Can we agree on the sprint backlog
-    * DOD
+    * Specify requirements for each item
 * Questions for social workers 
 * Trip to syddjurs
