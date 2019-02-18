@@ -10,3 +10,5 @@ Agenda
     * Can we split them into smaller items
     * Can we agree on the sprint backlog
     * DOD
+* questions for social workers 
+* trip to syddjurs
