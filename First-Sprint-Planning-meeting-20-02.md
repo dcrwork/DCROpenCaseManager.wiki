@@ -1,0 +1,9 @@
+Agenda
+* What are your roles in the project?
+* Explain current system
+* Get everybody on the github site
+* Sprint planning
+    * What product backlog items should we take
+    * Can we split them into smaller items
+    * Can we agree on the sprint backlog
+* DOD
