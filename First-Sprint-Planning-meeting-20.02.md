@@ -3,6 +3,8 @@ Agenda
 * Vision
 * Explain current system
 * Get everybody on the github site
+    * Explain DoD
+    * Show backlog
 * (Scrum 101)
 * Sprint planning
     * What product backlog items should we take
