@@ -12,5 +12,7 @@ Agenda
     * Can we split them into smaller items
     * Can we agree on the sprint backlog
     * Specify requirements for each item
+    * Estimation of user stories 
+
 * Questions for social workers 
 * Trip to syddjurs
