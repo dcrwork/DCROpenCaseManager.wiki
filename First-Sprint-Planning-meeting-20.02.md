@@ -8,4 +8,4 @@ Agenda
     * What product backlog items should we take
     * Can we split them into smaller items
     * Can we agree on the sprint backlog
-* DOD
+    * DOD
