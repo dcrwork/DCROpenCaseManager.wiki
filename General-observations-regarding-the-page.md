@@ -6,6 +6,7 @@
 * There is no overview of your own previous cases
 * We could order the cases after deadline and make color code (red-orange-gren)
 * Instead of going to a new page when selecting a case we could make a popup window where the interaction with the current case is done
+* If one is assigned to more than one role in a case, it is not visible what actions are related to what roles
 
 **Process pages:**
 * Søg process, does that include all DCR graphs or is there some kind of filter?
