@@ -14,6 +14,8 @@
     * The "handling" button does not work. What is it supposed to do?
 
 **Front page:**
+* When creating a case we choose people to the case
+    * Is this going to be a complete list of all the people in Syddjurs?
 
 **Formular page:**
 * What are formulars?
