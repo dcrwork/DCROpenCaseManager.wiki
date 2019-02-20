@@ -12,7 +12,7 @@ Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for de
 - [ ] <b>13/14/15/05</b>: 3rd exam review
 
 ## Sprints
-- [.] 13/02 - 20/02
+- [ ] 13/02 - 20/02
 - [ ] 20/02 - 06/03
 - [ ] 06/03 - 20/03
 - [ ] 20/03 - 03/04
