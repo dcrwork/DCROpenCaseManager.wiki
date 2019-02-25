@@ -16,14 +16,15 @@ The proposed solutions must be user tested.
 
 **Glossary:**
 
-Sager: En sag svarer til et barn
+De ord vi har aftalt er de ord vi bruger er: Sager, Indsatser og Aktiviteter.
 
-Børn: Et barn svarer til en sag. En sag kan have mange processer.
+Sager: En sag svarer til et barn. En sag kan have mange processer.
 
-Indsats: En indsats svarer til en process. 
+Børn: Et barn svarer til en sag. Vi siger normalt sag i stedet for barn.
 
-Process: En process svarer til en indsats. En process følger en DCR-graph. 
+Indsats: En indsats svarer til en process. En process følger en DCR-graph. 
 
+Process: En process svarer til en indsats. Vi siger normalt indsats i stedet for process. 
 
 Sprint review: A scrum review in the end of a sprint period. This meeting should review how well the sprint backlog has been accomplished.
 
