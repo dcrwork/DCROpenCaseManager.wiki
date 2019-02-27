@@ -25,5 +25,5 @@ Mondays and Wednesday(when it's not a sprint day): stand-up meeting <br>
 Every second(ish) Wednesday: SPRINT
 
 # Meetings
-Monday: 12.00 - ?? <br>
-Wednesday: 10.00 - ??
+Monday: 12.00 - 16 <br>
+Wednesday: 10.00 - 16/18
