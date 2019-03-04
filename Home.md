@@ -9,7 +9,7 @@ Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for de
 - [ ] <b>04/04</b>: 2nd delivery for exam review
 - [ ] <b>10/04 14.00-15.00</b>: 2nd exam review
 - [ ] <b>08/05</b>: 3rd delivery for exam review (Updated 25/02-19)
-- [ ] <b>13/14/15/05</b>: 3rd exam review
+- [ ] <b>10/05 09:30-11.00</b>: 3rd exam review
 
 ## Sprints
 - [ ] 13/02 - 20/02
