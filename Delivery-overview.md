@@ -23,7 +23,7 @@ Final review:
 - [ ] Slides of your review presentation
 - [ ] Product backlog & Sprint Backlog of the current Sprint (link / screen shots)
 - [ ] Process overview (separate document)
-- [ ] Technical overview (separate document)
+- [ ] Technical overview (separate document)
 
 Learning Diaries are part of the individual delivery. 
 
@@ -59,6 +59,6 @@ Learning Diaries are part of the individual delivery.
 - [ ] Helping the Scrum Team during the project, e.g., in communicating about the design or in dividing responsibilities.
 - [ ] Meeting the Client's needs after the project. Therefore, focus on what is complicated or not obvious from the code or code comments.
 - [ ] Document briefly the most important architectural design decisions.
-- [ ] Document one or more relevant views of your architecture design. 
+- [ ] Document one or more relevant views of your architecture design. 
  
 
