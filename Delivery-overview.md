@@ -1,5 +1,5 @@
 
-1st review:
+### 1st review:
 - [ ] Slides of your review presentation
 - [X] Product backlog & Sprint Backlog of the current Sprint (link / screen shots)
 - [ ] Process overview (separate document)
@@ -9,7 +9,7 @@
 Learning Diaries are part of the individual delivery. 
 
 
-2nd review:
+### 2nd review:
 - [ ] Slides of your review presentation
 - [ ] Product backlog & Sprint Backlog of the current Sprint (link / screen shots)
 - [ ] Process overview (separate document)
@@ -19,7 +19,7 @@ Learning Diaries are part of the individual delivery.
 
 
 
-Final review:
+### Final review:
 - [ ] Slides of your review presentation
 - [ ] Product backlog & Sprint Backlog of the current Sprint (link / screen shots)
 - [ ] Process overview (separate document)
@@ -27,12 +27,18 @@ Final review:
 
 Learning Diaries are part of the individual delivery. 
 
+**Differences for the final review**
+
+Final sprint must include:
+- [ ] Acceptance testing by the Client
+- [ ] Bug fixing and finalizing 
+- [ ] Preparing an excellent software demo for the project review
+- [ ] Creating the final report slide-set
+
+See differences in Project Review below. 
 
 
-
-
-
-**Below are the requirements for the different artifacts that need to be delivered.**
+## Below are the requirements for the different artifacts that need to be delivered.
 
 
 **Project review slides requirements:**
