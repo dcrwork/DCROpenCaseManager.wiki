@@ -7,7 +7,7 @@
 - [ ] Release burn-up chart
 - [ ] Main findings from the Sprint Retros (what you found, what you changed, how did it work)
 - [ ] A brief script and screenshots of the software demo that the team will show in the review
-
+- [ ] Personal learning diary
 
 
 2nd review:
@@ -18,7 +18,7 @@
 - [ ] Release burn-up chart
 - [ ] Main findings from the Sprint Retros (what you found, what you changed, how did it work)
 - [ ] A brief script and screenshots of the software demo that the team will show in the review
-
+- [ ] Personal learning diary
 
 
 Final review:
@@ -30,6 +30,7 @@ Final review:
 - [ ] Release burn-up chart
 - [ ] Main findings from the Sprint Retros (what you found, what you changed, how did it work)
 - [ ] A brief script and screenshots of the software demo that the team will show in the review
+- [ ] Personal learning diary
 
 **Specielt for final review!** 
 - [ ] Realized project scope vs. original/updated product vision
