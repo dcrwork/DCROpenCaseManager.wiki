@@ -32,7 +32,7 @@ Learning Diaries are part of the individual delivery.
 
 
 
-
+**Below are the requirements for the different artifacts that need to be delivered.**
 
 
 **Project review slides requirements:**
