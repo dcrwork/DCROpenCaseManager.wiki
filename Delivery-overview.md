@@ -1,8 +1,8 @@
 
 ### 1st review:
-- [ ] Slides of your review presentation
+- [X] Slides of your review presentation
 - [X] Product backlog & Sprint Backlog of the current Sprint (link / screen shots)
-- [ ] Process overview (separate document)
+- [X] Process overview (separate document)
 - [X] Technical overview (separate document)
 
 
