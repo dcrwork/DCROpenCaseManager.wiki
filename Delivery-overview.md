@@ -3,7 +3,8 @@
 - [ ] Slides of your review presentation
 - [ ] Product backlog & Sprint Backlog of the current Sprint (link / screen shots)
 - [ ] Process overview (separate document)
-- [ ] Technical overview (separate document)
+- [ ] Technical overview (separate document)
+
 
 Learning Diaries are part of the individual delivery. 
 
@@ -12,7 +13,7 @@ Learning Diaries are part of the individual delivery.
 - [ ] Slides of your review presentation
 - [ ] Product backlog & Sprint Backlog of the current Sprint (link / screen shots)
 - [ ] Process overview (separate document)
-- [ ] Technical overview (separate document)
+- [ ] Technical overview (separate document)
 
 Learning Diaries are part of the individual delivery. 
 
