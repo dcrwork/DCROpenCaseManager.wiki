@@ -28,6 +28,13 @@ Final review:
 Learning Diaries are part of the individual delivery. 
 
 
+
+
+
+
+
+
+
 **Project review slides requirements:**
 - [ ] Short summary of your product vision/goals for those new to your project (e.g. teachers)
 - [ ] Brief description of your team's ways of working (summarizing the Process Overview document in the First review, if big changes report them in the next reviews)
