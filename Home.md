@@ -4,7 +4,7 @@ Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for de
 
 # Important dates
 - [x] <b>11/02</b>: First meeting with PO
-- [ ] <b>07/03</b>: 1st delivery for exam review
+- [x] <b>07/03</b>: 1st delivery for exam review
 - [ ] <b>13/03 13.00-14.00</b>: 1st exam review
 - [ ] <b>04/04</b>: 2nd delivery for exam review
 - [ ] <b>10/04 14.00-15.00</b>: 2nd exam review
