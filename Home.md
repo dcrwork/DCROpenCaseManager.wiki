@@ -20,13 +20,13 @@ Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for de
 - [ ] 17/04 - 01/05
 - [ ] 01/05 - 08/05
 
-##Coaches
-###Reviews
+## Coaches
+### Reviews
 13/3: Michael
 10/4: Kirsten
 10/5: Michael
  
-###Sprint møder
+### Sprint møder
 6/3: Sandsynligvis Kirsten
 20/3: Kirsten fra kl. 12, hvis I tænker det er relevant
 3/4: Michael
