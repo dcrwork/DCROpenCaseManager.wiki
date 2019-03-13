@@ -20,6 +20,19 @@ Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for de
 - [ ] 17/04 - 01/05
 - [ ] 01/05 - 08/05
 
+##Coaches
+###Reviews
+13/3: Michael
+10/4: Kirsten
+10/5: Michael
+ 
+###Sprint møder
+6/3: Sandsynligvis Kirsten
+20/3: Kirsten fra kl. 12, hvis I tænker det er relevant
+3/4: Michael
+17/4: -
+1/5: Michael
+
 # SCRUM
 Mondays and Wednesday(when it's not a sprint day): stand-up meeting <br>
 Every second(ish) Wednesday: SPRINT
