@@ -4,6 +4,8 @@ Group CV: https://www.overleaf.com/project/5c52fff0443d3b1831289fe9
 
 ProcessOverview: https://www.overleaf.com/project/5c6a9f5199358507445177e9
 
+TechnicalOverview: https://www.overleaf.com/project/5c7fda398bf5e6760c261c9f
+
 
 Overleaf Emails:
 
@@ -25,5 +27,4 @@ alkn@itu.dk
 
 laura@lunddahl.com
 
-souri.amir111@gmail.com
-
+matias.funder@gmail.com
