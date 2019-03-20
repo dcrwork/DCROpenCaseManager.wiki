@@ -5,11 +5,11 @@ Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for de
 # Important dates
 - [x] <b>11/02</b>: First meeting with PO
 - [x] <b>07/03</b>: 1st delivery for exam review
-- [x] <b>13/03 13.00-14.00</b>: 1st exam review
+- [x] <b>13/03 13:00-14:00</b>: 1st exam review
 - [ ] <b>04/04</b>: 2nd delivery for exam review
-- [ ] <b>10/04 14.00-15.00</b>: 2nd exam review
+- [ ] <b>10/04 14:00-15:00</b>: 2nd exam review
 - [ ] <b>08/05</b>: 3rd delivery for exam review (Updated 25/02-19)
-- [ ] <b>10/05 09:30-11.00</b>: 3rd exam review
+- [ ] <b>10/05 09:30-11:00</b>: 3rd exam review
 
 ## Sprints
 - [x] 13/02 - 20/02
