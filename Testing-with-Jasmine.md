@@ -8,7 +8,7 @@ and install the following packages
 - Chutzpah test adapter for the Test Explore
 - Jasmine Snippet Pack
 
-![](https://imgur.com/wxU3c1r)
+![[images/extensions]]
 
 The last thing you need to do in order to get the test suite working is to restore the `npm` packages, it can be done through the terminal with `<path_to_the_roject>\OpenCasemanger` and then run the command `npm install` or simple find the `package.json` in the solution explore, **right-click > restore packages** and wait until it is done, there is an progress indicator in the bottom left corner.
 
