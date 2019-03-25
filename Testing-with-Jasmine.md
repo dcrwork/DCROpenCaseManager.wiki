@@ -1,8 +1,8 @@
 ## Installation
 
-In order to get the test suite up and running you need to jave [NodeJS](https://nodejs.org/en/) installed on your computer, if this isn't the case then go ahead and click on the link. Else feel free to proceed with this how-to.  
+In order to get the test suite up and running you need to have [NodeJS](https://nodejs.org/en/) installed on your computer, if this isn't the case then go ahead and click on the link. Else feel free to proceed with this how-to.  
 
-The next thing you wan't to do is to open **visual studio** open the extension manager, **Tools > Extensions and Updates** 
+The next thing you wan't to do is to open **visual studio**, open the extension manager, **Tools > Extensions and Updates**, 
 and install the following packages
 - Chutzpah test runner context menu extension
 - Chutzpah test adapter for the Test Explore
@@ -10,18 +10,22 @@ and install the following packages
 
 ![](https://github.com/DCRGraphsNet/DCROpenCaseManager/blob/Sprint3/ActivitiesStyle/Img/extensions.PNG)
 
-The last thing you need to do in order to get the test suite working is to restore the `npm` packages, it can be done through the terminal with `<path_to_the_roject>\OpenCasemanger` and then run the command `npm install` or simple find the `package.json` in the solution explore, **right-click > restore packages** and wait until it is done, there is an progress indicator in the bottom left corner.
+The last thing you need to do in order to get the test suite working is to restore the `npm` packages, it can be done in two ways:
+1. through the terminal with `<path_to_the_roject>\OpenCasemanger` and then run the command `npm install`.
+2. find the `package.json` in the solution explore, **right-click > restore packages** and wait until it is done, there is an progress indicator in the bottom left corner
+
+The second way of installing the packages might need the visual studio workload ``Node.js development` from **Tools > Get tools and features..**
 
 ![](https://github.com/DCRGraphsNet/DCROpenCaseManager/blob/Sprint3/ActivitiesStyle/Img/restore_packages.PNG)
 
 ----------------------------------------------------------------------------------------------------------------------
 
 ## Testing
+![](https://github.com/DCRGraphsNet/DCROpenCaseManager/blob/Sprint3/ActivitiesStyle/Img/folders.PNG)
 
 Now that the installation is done, we can proceed to the next step *testing* and actually make a test.
-The JavaScript files should always be places in the `Scripts` folder.
+The JavaScript files should always be placed in the `Scripts` folder.
 
-![](https://github.com/DCRGraphsNet/DCROpenCaseManager/blob/Sprint3/ActivitiesStyle/Img/folders.PNG)
 
 ```C#
 // BowlingGame.js
@@ -77,5 +81,9 @@ describe('The bowling game', function () {
     });
 });
 ```
+
+Every time something is written to the test file will the test explore be updated and you should able to see the newly added test in the test explore, if the test explore isn't visible the click on the search field top right corner and search for the **test explore**.
+![](https://github.com/DCRGraphsNet/DCROpenCaseManager/blob/Sprint3/ActivitiesStyle/Img/folders.PNG)
+
 
 If you wish to see more examples please click [here](https://jasmine.github.io/pages/docs_home.html)
