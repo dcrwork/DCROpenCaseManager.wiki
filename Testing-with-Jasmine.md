@@ -8,11 +8,11 @@ and install the following packages
 - Chutzpah test adapter for the Test Explore
 - Jasmine Snippet Pack
 
-![[images/extensions]]
+![](https://github.com/DCRGraphsNet/DCROpenCaseManager/blob/Sprint3/ActivitiesStyle/Img/extensions.PNG)
 
 The last thing you need to do in order to get the test suite working is to restore the `npm` packages, it can be done through the terminal with `<path_to_the_roject>\OpenCasemanger` and then run the command `npm install` or simple find the `package.json` in the solution explore, **right-click > restore packages** and wait until it is done, there is an progress indicator in the bottom left corner.
 
-![](https://imgur.com/WETJ6wU)
+![](https://github.com/DCRGraphsNet/DCROpenCaseManager/blob/Sprint3/ActivitiesStyle/Img/restore_packages.PNG)
 
 ----------------------------------------------------------------------------------------------------------------------
 
@@ -21,7 +21,7 @@ The last thing you need to do in order to get the test suite working is to resto
 Now that the installation is done, we can proceed to the next step *testing* and actually make a test.
 The JavaScript files should always be places in the `Scripts` folder.
 
-![](https://imgur.com/VoobteM)
+![](https://github.com/DCRGraphsNet/DCROpenCaseManager/blob/Sprint3/ActivitiesStyle/Img/folders.PNG)
 
 ```C#
 // BowlingGame.js
