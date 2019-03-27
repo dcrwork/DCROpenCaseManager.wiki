@@ -10,6 +10,7 @@ and install the following packages
 
 ![](https://github.com/DCRGraphsNet/DCROpenCaseManager/blob/Sprint3/ActivitiesStyle/Img/extensions.PNG)
 
+If you wan't to run the test through Karma you will need to follow the section below, otherwise please proceed to **Testing**
 The last thing you need to do in order to get the test suite working is to restore the `npm` packages, it can be done in two ways:
 1. through the terminal with `<path_to_the_roject>\OpenCasemanger` and then run the command `npm install`.
 2. find the `package.json` in the solution explore, **right-click > restore packages** and wait until it is done, there is an progress indicator in the bottom left corner
