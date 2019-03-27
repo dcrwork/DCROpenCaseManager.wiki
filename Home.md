@@ -39,4 +39,4 @@ Every second(ish) Wednesday: SPRINT
 
 # Meetings
 Monday: 12.00 - 16 <br>
-Wednesday: 10.00 - 16/18
+Wednesday: 09.00 - 16/18
