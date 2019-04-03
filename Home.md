@@ -15,7 +15,7 @@ Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for de
 - [x] 13/02 - 20/02
 - [x] 20/02 - 06/03
 - [x] 06/03 - 20/03
-- [ ] 20/03 - 03/04
+- [x] 20/03 - 03/04
 - [ ] 03/04 - 17/04
 - [ ] 17/04 - 01/05
 - [ ] 01/05 - 08/05
