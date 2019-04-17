@@ -7,7 +7,7 @@ Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for de
 - [x] <b>07/03</b>: 1st delivery for exam review
 - [x] <b>13/03 13:00-14:00</b>: 1st exam review
 - [x] <b>04/04</b>: 2nd delivery for exam review
-- [ ] <b>10/04 14:00-15:00</b>: 2nd exam review
+- [x] <b>10/04 14:00-15:00</b>: 2nd exam review
 - [ ] <b>08/05</b>: 3rd delivery for exam review (Updated 25/02-19)
 - [ ] <b>10/05 09:30-11:00</b>: 3rd exam review
 
@@ -16,7 +16,7 @@ Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for de
 - [x] 20/02 - 06/03
 - [x] 06/03 - 20/03
 - [x] 20/03 - 03/04
-- [ ] 03/04 - 17/04
+- [x] 03/04 - 17/04 (Actually ended at the 15/04)
 - [ ] 17/04 - 01/05
 - [ ] 01/05 - 08/05
 
