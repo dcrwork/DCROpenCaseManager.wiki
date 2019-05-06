@@ -1,3 +1,5 @@
+* Has a pull request been made?
+* Does it plan to merge to the correct branch? (SprintX/SprintX)
 * Does the project run/compile?
 * Does the implementation do what it is supposed to do?
 * Does the implementation look like the mockup? (If there are not any mockups, does it follow the general style of the project?)
