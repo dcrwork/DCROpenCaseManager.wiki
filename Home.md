@@ -1,7 +1,10 @@
 #Wiki for Syddjurs#
-* Sprint 0 - release June 14th
-** A 
-** B
+##  Sprint 0 - release June 14th
+The following GIT PBI's are included in this sprint:
+* 335 - Ved oprettelses af Løbende journalsager, bliver undertype ikke sat i Acadre.
+* 336 - Ved oprettelse af sager via CreateCaseAcadre, hvor sagstypen (CaseFileTypeCode) = BUSAG.
+* 334 - Som socialrådgiver ønsker jeg at barnets cpr nr fremgår i stamdata
+* 293 - DocumentMemoDescription is not displayed on documents in the Timeline.
 
 # Old - before June 2019#
 Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for details
