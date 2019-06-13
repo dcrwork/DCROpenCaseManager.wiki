@@ -1,3 +1,9 @@
+#Wiki for Syddjurs#
+- Sprint 0 - release June 14th
+-- a
+-- b
+
+# Old - before June 2019#
 Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for details
 
 [Overleaf Documents](https://github.com/DCRGraphsNet/DCROpenCaseManager/wiki/Overleaf-Documents)
