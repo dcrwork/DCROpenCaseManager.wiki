@@ -1,5 +1,5 @@
 #Wiki for Syddjurs#
-##  Sprint 0 - release June 14th
+##  Sprint 10 - release June 14th
 The following GIT PBI's are included in this sprint:
 * 335 - Ved oprettelses af Løbende journalsager, bliver undertype ikke sat i Acadre.
 * 336 - Ved oprettelse af sager via CreateCaseAcadre, hvor sagstypen (CaseFileTypeCode) = BUSAG.
