@@ -5,6 +5,7 @@ The following GIT PBI's are included in this sprint:
 * 336 - Ved oprettelse af sager via CreateCaseAcadre, hvor sagstypen (CaseFileTypeCode) = BUSAG.
 * 334 - Som socialrådgiver ønsker jeg at barnets cpr nr fremgår i stamdata
 * 293 - DocumentMemoDescription is not displayed on documents in the Timeline.
+* 286 - In "Stamdata" there is no space between "Forældremyndighed". It should be on to linie if there are to that have the custody.
 
 # Old - before June 2019#
 Please refer to [DCRGraphs.net wiki](https://wiki.dcrgraphs.net/wiki/108) for details
